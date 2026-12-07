@@ -5,7 +5,7 @@ Private Telegram finance bot (aiogram 3 + SQLite). Commands: /start, /balance, /
 ## Deploy (Oracle Cloud Always Free, Ubuntu)
 
 ```sh
-git clone https://github.com/<you>/finance-bot.git ~/finance-bot
+git clone https://github.com/tordev1/finance-bot.git ~/finance-bot
 cd ~/finance-bot
 sh deploy/setup.sh        # first run creates .env and stops
 nano .env                 # set BOT_TOKEN and OWNER_ID
