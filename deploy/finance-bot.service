@@ -1,0 +1,15 @@
+[Unit]
+Description=Finance Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/finance-bot
+EnvironmentFile=/home/ubuntu/finance-bot/.env
+ExecStart=/home/ubuntu/finance-bot/.venv/bin/python bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
